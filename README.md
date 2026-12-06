@@ -17,3 +17,7 @@ Cybersecurity student at King Saud University. Exploring cybersecurity through h
 
 ---
 <div align="center"><sub>Explore • Analyze • Defend</sub></div>
+
+<div align="center">
+<img src="./assets/threat-snake.svg" width="100%" alt="Animated threat hunting snake — decorative simulation" />
+</div>
