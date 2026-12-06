@@ -12,6 +12,7 @@ Cybersecurity student at King Saud University. Exploring cybersecurity through h
 ![Reverse Engineering](https://img.shields.io/badge/Reverse_Engineering-53368a?style=for-the-badge)
 ![Cryptography](https://img.shields.io/badge/Cryptography-53368a?style=for-the-badge)
 ![AI Security](https://img.shields.io/badge/AI_Security-53368a?style=for-the-badge)
+![Network Security](https://img.shields.io/badge/Network_Security-53368a?style=for-the-badge)
 
 </div>
 
