@@ -1,16 +1,19 @@
-## Hi there 👋
+<div align="center">
+<img src="./assets/cyber-banner.svg" width="100%" alt="Hello, I'm Shahad!" />
+</div>
 
-<!--
-**shahad-00/Shahad-00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About me
+Cybersecurity student at King Saud University. Exploring cybersecurity through hands-on labs, projects, and continuous learning.
 
-Here are some ideas to get you started:
+### Areas of interest
+<div align="center">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Malware Analysis](https://img.shields.io/badge/Malware_Analysis-53368a?style=for-the-badge)
+![Reverse Engineering](https://img.shields.io/badge/Reverse_Engineering-53368a?style=for-the-badge)
+![Cryptography](https://img.shields.io/badge/Cryptography-53368a?style=for-the-badge)
+![AI Security](https://img.shields.io/badge/AI_Security-53368a?style=for-the-badge)
+
+</div>
+
+---
+<div align="center"><sub>Explore • Analyze • Defend</sub></div>
