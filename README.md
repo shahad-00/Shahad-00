@@ -5,9 +5,7 @@
 </div>
 
 ### About me
-I'm Shahad, a cybersecurity student at King Saud University. I learn by doing, so most of what you'll find here comes from hands-on labs: taking malware apart in IDA Pro and OllyDbg, reverse engineering small programs, working with encryption in OpenSSL, and scanning networks with Nmap.
-
-My graduation project brought together two things I care about, AI and security. We tested how machine-learning intrusion detection systems for IoT hold up when attackers combine several evasion attacks. I also enjoy building things that help people, like a smart shoe prototype that warns visually impaired users about obstacles.
+I'm Shahad, a cybersecurity student at King Saud University. I'm curious about how systems work and how they can be attacked, and I enjoy learning through hands-on practice. I'm especially drawn to the space where AI and security meet, and I'm always looking to grow, learn something new, and build a strong foundation in defending systems.
 
 ### Featured project
 
