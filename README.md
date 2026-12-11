@@ -5,7 +5,7 @@
 </div>
 
 ### About me
-I'm Shahad, a cybersecurity student at King Saud University. I'm curious about how systems work and how they can be attacked, and I enjoy learning through hands-on practice. I'm especially drawn to the space where AI and security meet, and I'm always looking to grow, learn something new, and build a strong foundation in defending systems.
+Cybersecurity student at King Saud University. Exploring cybersecurity through hands-on labs, projects, and continuous learning.
 
 ### Featured project
 
